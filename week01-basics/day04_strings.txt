@@ -1,0 +1,85 @@
+Day04 字符串魔法
+
+大家好！Day04来啦！今天我们深入聊聊字符串。不管是做数据分析还是网页开发，处理文本都是最常见的任务之一，所以字符串操作必须拿下。
+
+一、字符串的常用方法
+
+Python为字符串提供了超多实用方法，来一个个看：
+
+大小写转换：
+text = "Hello, Python学习者！"
+text.upper()  # 全部变大写：HELLO, PYTHON学习者！
+text.lower()  # 全部变小写：hello, python学习者！
+text.capitalize()  # 首字母大写：Hello, python学习者！
+
+查找和统计：
+sentence = "Python是最好的编程语言，Python很简单"
+sentence.count("Python")  # 统计出现次数：2
+sentence.find("Python")  # 找第一次出现的位置：0
+
+替换：
+sentence.replace("Python", "Java")
+# 变成：Java是最好的编程语言，Java很简单
+注意replace不会改变原字符串，而是返回一个新的。
+
+去除空白：
+messy = "  Hello World  "
+messy.strip()  # 去掉两端空格："Hello World"
+messy.lstrip()  # 只去掉左边
+messy.rstrip()  # 只去掉右边
+
+二、字符串切片（超级重要）
+
+切片就是从字符串里"切"出一部分。语法是 [start:end:step]：
+
+s = "ABCDEFGHIJ"
+s[0:3]   # 从第0个取到第3个（不含）：ABC
+s[3:6]   # DEF
+s[-3:]   # 最后3个：HIJ
+s[::2]   # 隔一个取一个：ACEGI
+s[::-1]  # 反转字符串：JIHGFEDCBA
+
+切片在Python里到处都在用，不光是字符串，列表也支持切片。这个一定要熟练掌握。
+
+三、三种格式化方式
+
+在字符串里嵌入变量，有三种写法：
+
+1. 老式写法（了解就行）：
+"我叫%s，今年%d岁" % ("小红", 20)
+
+2. format方法（也常用）：
+"我叫{}，今年{}岁".format("小红", 20)
+
+3. f-string（最推荐）：
+name = "小红"
+age = 20
+f"我叫{name}，今年{age}岁"
+
+f-string最简洁直观，日常就用这个。它还能做格式化：
+f"保留2位小数: {95.678:.2f}"  # 95.68
+f"百分比: {0.856:.1%}"  # 85.6%
+
+四、常用判断方法
+
+test_str = "Hello123"
+test_str.startswith("Hello")  # 是否以Hello开头：True
+test_str.endswith("123")  # 是否以123结尾：True
+test_str.isalpha()  # 是否全是字母：False
+test_str.isdigit()  # 是否全是数字：False
+
+这些在做输入验证的时候特别有用。
+
+五、今日小练习
+
+1. 写一个程序：输入一个字符串，判断它是不是回文（正读反读都一样）
+2. 输入一句英文，把每个单词的首字母大写后输出
+3. 挑战题：输入一个邮箱地址，验证是否包含@符号且@不在开头和结尾
+
+六、学习心得
+
+字符串操作看起来简单，但实际开发中用得太多了。特别是切片和f-string，基本上每天写代码都会用到。建议把今天学的这些方法多练习几遍，形成肌肉记忆。
+
+明天是第一周的最后一天，我们会做一个综合小项目，把这几天学的知识串起来！
+
+标签：#Python入门 #编程学习 #零基础学编程 #30天学Python #字符串操作
